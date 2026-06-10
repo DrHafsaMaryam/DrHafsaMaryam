@@ -1,16 +1,32 @@
-## Hi there 👋
+Hafsa Maryam
 
-<!--
-**DrHafsaMaryam/DrHafsaMaryam** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+MBBCh Graduate | Family Medicine | Precision Medicine | Pharmacogenomics | HealthTech
 
-Here are some ideas to get you started:
+About Me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I am an MBBCh graduate from Dubai Medical University with interests in Family Medicine, Precision Medicine, Pharmacogenomics, Clinical Research, and Healthcare Innovation.
+
+Currently involved in clinical medicine, research, and health technology initiatives, with a focus on improving patient care through evidence-based and personalized approaches.
+
+Current Focus
+Family Medicine
+Precision Medicine
+Pharmacogenomics
+Clinical Research
+Health Technology
+Medical Affairs
+Projects
+Pharmedic
+
+Clinical and Medical Affairs, precision medicine initiatives, SOP development, and healthcare innovation.
+
+Clinical Research
+
+Research projects, scientific presentations, and academic collaborations.
+
+Medical Education
+
+Clinical learning resources, revision materials, and educational content.
+
+Connect
+LinkedIn: www.linkedin.com/in/hafsamaryamm
